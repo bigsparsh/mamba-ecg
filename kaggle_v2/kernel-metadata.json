@@ -1,0 +1,13 @@
+{
+  "id": "bigsparsh/mamba-ecg-v2",
+  "title": "mamba-ecg-v2",
+  "code_file": "mamba_ecg_v2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bigsparsh/mamba-ecg-final",
+  "title": "mamba-ecg-final",
+  "code_file": "mamba_ecg_final.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

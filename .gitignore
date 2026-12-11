@@ -1,0 +1,14 @@
+.venv/
+data/
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+kaggle.json
+.env
+kaggle/mamba_ecg.ipynb
+kaggle_ablation/*.ipynb
+kaggle_diag/*.ipynb
+kaggle_v2/*.ipynb
+kaggle_final/*.ipynb
+kaggle_seq/*.ipynb
+kaggle_plain/*.ipynb
